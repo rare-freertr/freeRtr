@@ -19036,3 +19036,5 @@ qc pass: dynamic ibgp rr
 qc pass: dynamic bgp route server
 ---------------------------------- 2026-12-12 10:32:40 26.12.12
 qc pass: interop8: ebgp provider role
+---------------------------------- 2026-12-12 12:44:23 26.12.12
+qc pass: interop2: ebgp peer role

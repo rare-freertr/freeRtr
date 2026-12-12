@@ -1,6 +1,6 @@
 url;file;result;test
 -;-;-;freeRouter v26.12.12-cur, done by sprscc13@mrn0b0dy.
--;-;-;2026-12-12 10:49:55, took 00:17:15, with 50 workers, on 4507 cases, 0 failed, 0 traces, 13 retries
+-;-;-;2026-12-12 13:02:10, took 00:17:47, with 50 workers, on 4508 cases, 0 failed, 0 traces, 14 retries
 -;-;-;./rtr.bin, null
 http://sources.freertr.org/cfg/basic01.tst;basic01.tst;success;dummy test
 http://sources.freertr.org/cfg/basic02.tst;basic02.tst;success;interface with slot
@@ -1429,6 +1429,7 @@ http://sources.freertr.org/cfg/intop2-bgp24.tst;intop2-bgp24.tst;success;interop
 http://sources.freertr.org/cfg/intop2-bgp25.tst;intop2-bgp25.tst;success;interop2: bgp with php labels
 http://sources.freertr.org/cfg/intop2-bgp26.tst;intop2-bgp26.tst;success;interop2: bgp ao authentication
 http://sources.freertr.org/cfg/intop2-bgp27.tst;intop2-bgp27.tst;success;interop2: bgp extended nexthop
+http://sources.freertr.org/cfg/intop2-bgp28.tst;intop2-bgp28.tst;success;interop2: ebgp peer role
 http://sources.freertr.org/cfg/intop2-eigrp01.tst;intop2-eigrp01.tst;success;interop2: eigrp
 http://sources.freertr.org/cfg/intop2-eigrp02.tst;intop2-eigrp02.tst;success;interop2: eigrp prefix withdraw
 http://sources.freertr.org/cfg/intop2-eth01.tst;intop2-eth01.tst;success;interop2: ethernet encapsulation
